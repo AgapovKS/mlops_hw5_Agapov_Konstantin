@@ -1,6 +1,6 @@
 # mlops_hw5_Agapov_Konstantin
 
-Проект демонстрирует автоматизированный конвейер переобучения и деплоя ML-модели с использованием Apache Airflow, Terraform  и уведомлений о выводе новой версии модели в продакшен.
+Проект демонстрирует автоматизированный конвейер переобучения и деплоя ML-модели с использованием Apache Airflow, Terraform  и уведомлений в Telegram о выводе новой версии модели в продакшен.
 
 ## Структура проекта
 
@@ -136,3 +136,11 @@ terraform apply
 2. просмотреть логи задач в Airflow UI
 
 ## Скрины работы:
+1. Скрины работы Airflow
+<img width="1914" height="669" alt="image" src="https://github.com/user-attachments/assets/8abdd740-c516-432d-8190-962199c108e4" />
+
+2. Заданная версия модели
+<img width="941" height="70" alt="image" src="https://github.com/user-attachments/assets/6f0fd31e-1c93-4214-bbf0-dacbaf927c9c" />
+
+3. Уведомление в Telegram боте (@agapov_mlops_bot)
+<img width="1486" height="967" alt="image" src="https://github.com/user-attachments/assets/48b90f87-c51f-49bb-8a42-0c35a6b50450" />
