@@ -40,7 +40,7 @@ def send_notification():
 with DAG(
     dag_id="ml_retrain_pipeline",
     start_date=datetime(2025, 1, 1),
-    schedule_interval="@daily",
+    schedule="@daily",
     catchup=False,
     tags=['mipt_homework']
 ) as dag:
